@@ -1,0 +1,14 @@
+C:\Users\ewepu\Desktop\example\bin\Debug\net10.0\CollectionsOopExample.exe
+C:\Users\ewepu\Desktop\example\bin\Debug\net10.0\CollectionsOopExample.deps.json
+C:\Users\ewepu\Desktop\example\bin\Debug\net10.0\CollectionsOopExample.runtimeconfig.json
+C:\Users\ewepu\Desktop\example\bin\Debug\net10.0\CollectionsOopExample.dll
+C:\Users\ewepu\Desktop\example\bin\Debug\net10.0\CollectionsOopExample.pdb
+C:\Users\ewepu\Desktop\example\obj\Debug\net10.0\CollectionsOopExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ewepu\Desktop\example\obj\Debug\net10.0\CollectionsOopExample.AssemblyInfoInputs.cache
+C:\Users\ewepu\Desktop\example\obj\Debug\net10.0\CollectionsOopExample.AssemblyInfo.cs
+C:\Users\ewepu\Desktop\example\obj\Debug\net10.0\CollectionsOopExample.csproj.CoreCompileInputs.cache
+C:\Users\ewepu\Desktop\example\obj\Debug\net10.0\CollectionsOopExample.dll
+C:\Users\ewepu\Desktop\example\obj\Debug\net10.0\refint\CollectionsOopExample.dll
+C:\Users\ewepu\Desktop\example\obj\Debug\net10.0\CollectionsOopExample.pdb
+C:\Users\ewepu\Desktop\example\obj\Debug\net10.0\CollectionsOopExample.genruntimeconfig.cache
+C:\Users\ewepu\Desktop\example\obj\Debug\net10.0\ref\CollectionsOopExample.dll
